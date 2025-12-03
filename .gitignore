@@ -1,0 +1,108 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.ncb
+*.aps
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.idb
+*.ipch
+*.log
+*.tlog
+*.trx
+*.bak
+*.sbr
+*.bsc
+*.res
+*.pch
+*.pchi
+*.sdf
+*.opensdf
+*.vshost.*
+*.VC.db
+*.VC.opendb
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.vspcc
+*.build.log
+*.lastbuildstate
+*.lastcodeanalysisstate
+*.resharper
+*.dotSettings
+*.testsettings
+*.csi
+*.cache
+*.coverage
+*.coveragexml
+*.tmp
+*.psess
+*.vsp
+*.vspx
+*.vsmd
+*.vsmdi
+*.local
+*.ncrunch
+*.ncrunch_temp
+*.ncrunch_cache
+*.rdc
+*.etl
+*.pft
+*.vgdb
+*.vgdbg
+*.vgdbx
+
+# Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+Win32/
+bin/
+obj/
+out/ # Common for CMake-based projects
+
+# C++ specific
+*.o
+*.a
+*.lo
+*.la
+*.so
+*.dylib
+*.d
+*.gcno
+*.gcda
+*.gch
+*.stackdump
+*.core
+*.out # Executable files without extension
+*.lib # Static libraries
+*.dll # Dynamic link libraries
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_CPack_Packages/
+build/ # Common build directory for CMake
+
+# ReSharper
+*.ReSharperReport.html
+*.ReSharper.user
+*.ReSharper.DotSettings
+*.ReSharper.Rider.DotSettings
+
+# Other potential exclusions
+.vscode/ # VS Code specific settings
+*~ # Backup files
+#*# # Emacs backup files
+.#* # Emacs lock files
